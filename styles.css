@@ -179,6 +179,7 @@ a:focus {
 .article h2 {
     margin: 0 0 16px;
     font-size: 22px;
+    text-align: center;
 }
 
 .article p {
@@ -190,16 +191,8 @@ a:focus {
     background-color: white;
 }
 
-.article:first-child h2 {
-    text-align: right;
-}
-
 .article:nth-child(even) {
     flex-direction: row-reverse;
-}
-
-.article:nth-child(even) h2 {
-    text-align: center;
 }
 
 .article a {
