@@ -2,242 +2,96 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <title>Топ футболистов мира</title>
-    <link rel="stylesheet" type="text/css" href="styles.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мир футбола</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-
-    <h1 class="header">
-        Футбол
-    </h1>
-
-    <div class="menu">
-        <a href="PageMain.html#page-main"
-           id="page-main" class="active">
-            О футболе
-        </a>
-
-        <a href="PagewithTable.html#page-table">
-            Топ футболистов
-        </a>
-
-        <a href="#">
-            Лига чемпионов
-        </a>
-
-        <a href="#">
-            Чемпионат мира
-        </a>
-    </div>
-
+    <header class="header" id="page-main">
+        <h1>Мир футбола</h1>
+        <nav class="menu">
+            <a href="PageMain.html#page-main" class="active">О футболе</a>
+            <a href="PagewithTable.html#page-table">Топ футболистов</a>
+            <a href="#champions-league">Лига чемпионов</a>
+            <a href="#world-cup">Чемпионат мира</a>
+        </nav>
+    </header>
 
     <div class="banner">
+        <div><img src="images/bannerlight_blue.jpg" alt="Футбольный мяч на поле под прожекторами"></div>
+        <div><img src="images/banner_pink.jpg" alt="Футболист наносит удар по мячу"></div>
+        <div><img src="images/banner_grey.jpg" alt="Эмблема Реал Мадрида на футболке"></div>
+        <div><img src="images/banner_yellow.jpg" alt="Футболисты сидят рядом на ограде"></div>
+        <div><img src="images/banner_blue.jpg" alt="Игрок ведёт футбольный мяч"></div>
+    </div>
 
-        <div>
-
-            <div class="banner-left">
-
-                <div class="banner-grey">
-                    <img src="images/image-gray.png"
-                         alt="grey">
+    <main class="content">
+        <aside class="cards">
+            <article class="card">
+                <div>
+                    <h2>Криштиану Роналду</h2>
+                    <p>Португалия</p>
+                    <p>Форвард сборной Португалии.</p>
+                    <a href="PageRonaldo.html#ronaldo-page">Подробнее »</a>
                 </div>
-
-                <div class="banner-blue">
-                    <img src="images/image-blue.png"
-                         alt="blue">
+                <img src="images/ronaldomain.jpg" alt="Криштиану Роналду">
+            </article>
+            <article class="card">
+                <div>
+                    <h2>Ромелу Лукаку</h2>
+                    <p>Бельгия</p>
+                    <p>Нападающий сборной Бельгии.</p>
+                    <a href="PagewithTable.html#page-table">Подробнее »</a>
                 </div>
+                <img src="images/lukaku.jpg" alt="Ромелу Лукаку">
+            </article>
+            <article class="card">
+                <div>
+                    <h2>Лионель Месси</h2>
+                    <p>Аргентина</p>
+                    <p>Футболист сборной Аргентины.</p>
+                    <a href="PagewithTable.html#page-table">Подробнее »</a>
+                </div>
+                <img src="images/messi.jpg" alt="Лионель Месси">
+            </article>
+            <article class="card">
+                <div>
+                    <h2>Джуд Беллингем</h2>
+                    <p>Англия</p>
+                    <p>Полузащитник сборной Англии.</p>
+                    <a href="PagewithTable.html#page-table">Подробнее »</a>
+                </div>
+                <img src="images/belingham.jpg" alt="Джуд Беллингем">
+            </article>
+        </aside>
 
-            </div><div class="banner-pink">
-                <img src="images/image-pink.png"
-                     alt="pink">
-            </div>
+        <section class="articles">
+            <article class="article" id="world-cup">
+                <div>
+                    <h2>Кубок чемпионата мира</h2>
+                    <p>Кубок чемпионата мира FIFA — главный трофей мирового футбола, который получает сборная, победившая на чемпионате мира. Современный кубок используется с 1974 года и изготовлен из золота.</p>
+                    <p>В истории турнира особое место занимают легендарные футболисты. Диего Марадона прославился благодаря выдающейся технике и дриблингу. Главным достижением его карьеры стала победа на чемпионате мира 1986 года.</p>
+                    <p>Зинедин Зидан выступал за «Ювентус», «Реал Мадрид» и сборную Франции. Он стал чемпионом мира в 1998 году и чемпионом Европы в 2000 году. Бразилец Роналдо Назарио дважды становился чемпионом мира.</p>
+                    <a href="#">Подробнее »</a>
+                </div>
+                <img src="images/ChWorld.jpg" alt="Кубок чемпионата мира FIFA">
+            </article>
 
-        </div><div class="banner-yellow">
-            <img src="images/image-yellow.png"
-                 alt="yellow">
-        </div>
+            <article class="article" id="champions-league">
+                <div>
+                    <h2>Лига чемпионов</h2>
+                    <p>Кубок Лиги чемпионов УЕФА — трофей, который вручается победителю главного европейского клубного турнира. За него соревнуются сильнейшие футбольные клубы Европы.</p>
+                    <p>История европейского клубного футбола связана с известными игроками. Зинедин Зидан выступал за «Ювентус» и «Реал Мадрид». Роналдо Назарио играл за «Барселону», «Интер», «Реал Мадрид» и «Милан».</p>
+                    <p>Наряду с командными трофеями в футболе существуют индивидуальные награды. Золотой мяч — ежегодная награда одному из лучших футболистов мира. Она была учреждена французским журналом France Football в 1956 году.</p>
+                    <a href="#">Подробнее »</a>
+                </div>
+                <img src="images/LC.jpg" alt="Кубок Лиги чемпионов УЕФА">
+            </article>
+        </section>
+    </main>
 
-    </div>
-
-
-    <div class="cards">
-
-        <div class="card">
-            <img src="images/ronaldomain.jpg"
-                 alt="Криштиану Роналду">
-
-            <h2>Криштиану Роналду</h2>
-            <p>Португалия</p>
-
-            <a href="PageRonaldo.html#ronaldo-page">
-                Подробнее >
-            </a>
-        </div><div class="card">
-            <img src="images/lukaku.jpg"
-                 alt="Лукаку">
-
-            <h2>Ромелу Лукаку</h2>
-            <p>Бельгия</p>
-
-            <a href="#">
-                Подробнее >
-            </a>
-        </div><div class="card">
-            <img src="images/messi.jpg"
-                 alt="Месси">
-
-            <h2>Леонель Месси</h2>
-            <p>Аргентина</p>
-
-            <a href="#">
-                Подробнее >
-            </a>
-        </div><div class="card">
-            <img src="images/belingham.jpg"
-                 alt="Беллингем">
-
-            <h2>Джуд Белингхам</h2>
-            <p>Англия</p>
-
-            <a href="#">
-                Подробнее >
-            </a>
-        </div><div class="card">
-            <img src="images/mbappe.jpg"
-                 alt="Мбаппе">
-
-            <h2>Киллиан Мбаппе</h2>
-            <p>Франция</p>
-
-            <a href="#">
-                Подробнее >
-            </a>
-        </div>
-
-    </div>
-
-
-    <div class="articles">
-
-        <div>
-            <h2>Легендарные футболисты</h2><h2>Главные футбольные награды</h2>
-        </div>
-        
-        <div>
-
-            <div class="article">
-                <img src="images/zidane.jpg" alt="Зинедин Зидан">
-
-                <h3>Зинедин Зидан, Франция</h3>
-
-                <p>
-                    Зинедин Зидан — французский футболист и тренер
-                    алжирского происхождения, родившийся в 1972 году.
-                    Он выступал за «Ювентус», «Реал Мадрид»
-                    и сборную Франции. Зидан стал чемпионом мира
-                    в 1998 году и чемпионом Европы в 2000 году.
-                </p>
-
-                <a href="#">Подробнее »</a>
-            </div><div class="article">
-                <img src="images/ChWorld.jpg" alt="Кубок мира">
-
-                <h3>Кубок чемпионата мира</h3>
-
-                <p>
-                    Кубок чемпионата мира FIFA — главный трофей
-                    мирового футбола, который получает сборная,
-                    победившая на чемпионате мира.
-                    Современный кубок используется с 1974 года
-                    и изготовлен из золота.
-                </p>
-
-                <a href="#">Подробнее »</a>
-            </div>
-
-        </div>
-        
-        <div>
-
-            <div class="article">
-                <img src="images/maradona.jpg" alt="Диего Марадона">
-
-                <h3>Диего Марадона, Аргентина</h3>
-
-                <p>
-                    Диего Марадона — легендарный аргентинский
-                    футболист, родившийся в 1960 году.
-                    Он прославился благодаря выдающейся технике
-                    и дриблингу. Главным достижением Марадоны
-                    стала победа на чемпионате мира 1986 года.
-                </p>
-
-                <a href="#">Подробнее »</a>
-            </div><div class="article">
-                <img src="images/LC.jpg" alt="Лига чемпионов">
-
-                <h3>Кубок Лиги чемпионов</h3>
-
-                <p>
-                    Кубок Лиги чемпионов УЕФА — трофей,
-                    который вручается победителю главного
-                    европейского клубного турнира.
-                    За него соревнуются сильнейшие
-                    футбольные клубы Европы.
-                </p>
-
-                <a href="#">Подробнее »</a>
-            </div>
-
-        </div>
-
-        <div>
-
-            <div class="article">
-                <img src="images/teeth%20ronaldo.jpg"
-                     alt="Роналдо Назарио">
-
-                <h3>Роналдо Назарио, Бразилия</h3>
-
-                <p>
-                    Роналдо Назарио, также известный как «Зубастик»,
-                    — легендарный бразильский футболист.
-                    Он выступал за «Барселону», «Интер»,
-                    «Реал Мадрид» и «Милан».
-                    Дважды становился чемпионом мира.
-                </p>
-
-                <a href="#">Подробнее »</a>
-            </div><div class="article">
-                <img src="images/golden%20ball.jpg"
-                     alt="Золотой мяч">
-
-                <h3>Золотой мяч</h3>
-
-                <p>
-                    Золотой мяч — ежегодная индивидуальная награда,
-                    которая вручается одному из лучших
-                    футболистов мира.
-                    Она была учреждена французским
-                    журналом France Football в 1956 году.
-                </p>
-
-                <a href="#">Подробнее »</a>
-            </div>
-
-        </div>
-
-    </div>
-
-    <hr>
-    
     <footer>
-        <strong>Группа Б9124-09.03.04(3)</strong>
-        <br>
-        <strong>Автор: Ковгунов Дмитрий Викторович</strong>
+        <p>2026 · Группа Б9124-09.03.04(3) · Ковгунов Д. В.</p>
     </footer>
-    
-    <hr>
-
 </body>
 </html>
