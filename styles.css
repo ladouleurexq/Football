@@ -83,9 +83,14 @@ a:focus {
 }
 
 .banner img {
-    object-fit: cover;
     width: 100%;
     height: 100%;
+}
+
+@media (min-width: 901px) {
+    .banner img {
+        object-fit: cover;
+    }
 }
 
 .banner > div:first-child { 
@@ -133,7 +138,6 @@ a:focus {
 .card > div,
 .article > div {
     flex: 1;
-    min-width: 0;
 }
 
 .card > img {
@@ -150,13 +154,11 @@ a:focus {
     margin: 0 0 10px;
 }
 
-/* Соседний селектор: страна сразу после имени футболиста. */
 .card h2 + p {
     color: #465B70;
     font-style: italic;
 }
 
-/* Чётные карточки разворачиваются и получают рамку, как в шаблоне. */
 .card:nth-child(even) {
     flex-direction: row-reverse;
     border: 1px solid #9AAAB8;
@@ -246,25 +248,21 @@ footer {
         grid-template-columns: 1fr;
     }
 
-    .card:nth-child(odd),
-    .article:nth-child(odd) {
-        flex-direction: row-reverse;
-    }
-
-    .card:nth-child(even),
-    .article:nth-child(even) {
-        flex-direction: row;
-    }
-
     .card,
-    .article {
+    .card:nth-child(even),
+    .article,
+    .article:nth-child(even) {
         gap: 12px;
+        flex-direction: column-reverse;
+        align-items: stretch;
     }
 
     .card > img,
     .article > img {
         width: 35%;
+        height: auto;
         flex-shrink: 0;
+        align-self: center;
     }
 
     .card:nth-child(odd),
