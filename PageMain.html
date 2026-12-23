@@ -4,94 +4,121 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Мир футбола</title>
-    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
-<body>
-    <header class="header" id="page-main">
-        <h1>Мир футбола</h1>
-        <nav class="menu">
-            <a href="PageMain.html#page-main" class="active">О футболе</a>
-            <a href="PagewithTable.html#page-table">Топ футболистов</a>
-            <a href="#champions-league">Лига чемпионов</a>
-            <a href="#world-cup">Чемпионат мира</a>
-        </nav>
-    </header>
+<body class="bg-sky-50 text-slate-800">
+<header id="page-main" class="mx-auto my-4 flex w-[90%] flex-wrap lg:flex-nowrap items-center justify-between gap-5 border border-blue-200 bg-white px-4 py-2.5">
+    <h1 class="text-xl font-bold text-slate-800">Мир футбола</h1>
 
-    <div class="banner">
-        <div><img src="images/bannerlight_blue.jpg" alt="Футбольный мяч на поле под прожекторами"></div>
-        <div><img src="images/banner_pink.jpg" alt="Футболист наносит удар по мячу"></div>
-        <div><img src="images/banner_grey.jpg" alt="Эмблема Реал Мадрида на футболке"></div>
-        <div><img src="images/banner_yellow.jpg" alt="Футболисты сидят рядом на ограде"></div>
-        <div><img src="images/banner_blue.jpg" alt="Игрок ведёт футбольный мяч"></div>
+    <input type="checkbox" id="menu-toggle" class="hidden peer">
+
+    <label for="menu-toggle" class="cursor-pointer rounded border border-blue-200 p-2 text-sky-700 hover:text-sky-900 lg:hidden">
+        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+    </label>
+
+    <nav class="hidden w-full grid-cols-2 gap-1.5 peer-checked:grid lg:grid lg:w-auto lg:grid-cols-4">
+        <a href="PageMain.html#page-main" class="bg-sky-700 p-2.5 text-center text-white no-underline">О футболе</a>
+        <a href="PagewithTable.html#page-table" class="p-2.5 text-center text-sky-700 no-underline hover:bg-sky-700 hover:text-white">Топ футболистов</a>
+        <a href="#champions-league" class="p-2.5 text-center text-sky-700 no-underline hover:bg-sky-700 hover:text-white">Лига чемпионов</a>
+        <a href="#world-cup" class="p-2.5 text-center text-sky-700 no-underline hover:bg-sky-700 hover:text-white">Чемпионат мира</a>
+    </nav>
+</header>
+
+<div class="mx-auto my-4 grid w-[90%] gap-2 grid-cols-2 xl:h-110 xl:grid-cols-3 xl:grid-rows-3 xl:gap-2">
+    <div class="h-40 overflow-hidden bg-sky-200 xl:row-span-3 xl:h-auto">
+        <img class="h-full w-full " src="images/bannerlight_blue.jpg" alt="Футбольный мяч на поле под прожекторами">
     </div>
 
-    <main class="content">
-        <aside class="cards">
-            <article class="card">
-                <div>
-                    <h2>Криштиану Роналду</h2>
-                    <p>Португалия</p>
-                    <p>Форвард сборной Португалии.</p>
-                    <a href="PageRonaldo.html#ronaldo-page">Подробнее »</a>
-                </div>
-                <img src="images/ronaldomain.jpg" alt="Криштиану Роналду">
-            </article>
-            <article class="card">
-                <div>
-                    <h2>Ромелу Лукаку</h2>
-                    <p>Бельгия</p>
-                    <p>Нападающий сборной Бельгии.</p>
-                    <a href="PagewithTable.html#page-table">Подробнее »</a>
-                </div>
-                <img src="images/lukaku.jpg" alt="Ромелу Лукаку">
-            </article>
-            <article class="card">
-                <div>
-                    <h2>Лионель Месси</h2>
-                    <p>Аргентина</p>
-                    <p>Футболист сборной Аргентины.</p>
-                    <a href="PagewithTable.html#page-table">Подробнее »</a>
-                </div>
-                <img src="images/messi.jpg" alt="Лионель Месси">
-            </article>
-            <article class="card">
-                <div>
-                    <h2>Джуд Беллингем</h2>
-                    <p>Англия</p>
-                    <p>Полузащитник сборной Англии.</p>
-                    <a href="PagewithTable.html#page-table">Подробнее »</a>
-                </div>
-                <img src="images/belingham.jpg" alt="Джуд Беллингем">
-            </article>
-        </aside>
+    <div class="h-40 overflow-hidden bg-rose-200 xl:col-span-2 xl:h-auto">
+        <img class="h-full w-full " src="images/banner_pink.jpg" alt="Футболист наносит удар по мячу">
+    </div>
 
-        <div class="articles">
-            <div class="article" id="world-cup">
-                <div>
-                    <h2>Кубок чемпионата мира</h2>
-                    <p>Кубок чемпионата мира FIFA — главный трофей мирового футбола, который получает сборная, победившая на чемпионате мира. Современный кубок используется с 1974 года и изготовлен из золота.</p>
-                    <p>В истории турнира особое место занимают легендарные футболисты. Диего Марадона прославился благодаря выдающейся технике и дриблингу. Главным достижением его карьеры стала победа на чемпионате мира 1986 года.</p>
-                    <p>Зинедин Зидан выступал за «Ювентус», «Реал Мадрид» и сборную Франции. Он стал чемпионом мира в 1998 году и чемпионом Европы в 2000 году. Бразилец Роналдо Назарио дважды становился чемпионом мира.</p>
-                    <a href="#">Подробнее »</a>
-                </div>
-                <img src="images/ChWorld.jpg" alt="Кубок чемпионата мира FIFA">
+    <div class="h-40 overflow-hidden bg-stone-400 xl:col-span-2 xl:h-auto">
+        <img class="h-full w-full" src="images/banner_grey.jpg" alt="Эмблема Реал Мадрида на футболке">
+    </div>
+
+    <div class="h-40 overflow-hidden bg-orange-200 xl:h-auto">
+        <img class="h-full w-full " src="images/banner_yellow.jpg" alt="Футболисты сидят рядом на ограде">
+    </div>
+
+    <div class="h-40 overflow-hidden bg-cyan-300 col-span-2 xl:col-span-1 xl:h-auto">
+        <img class="h-full w-full " src="images/banner_blue.jpg" alt="Игрок ведёт футбольный мяч">
+    </div>
+</div>
+
+<main class="mx-auto my-4 grid w-[90%] grid-cols-1 items-start gap-6 xl:grid-cols-[minmax(260px,1fr)_4fr]">
+    <aside class="grid lg:grid-cols-2 xl:grid-cols-1 gap-5">
+        <article class="flex flex-col-reverse items-stretch gap-3 p-2.5 text-left border border-sky-300 bg-sky-100 hover:bg-blue-100 lg:flex-row lg:items-start lg:gap-4 lg:text-right">
+            <div class=" flex-1">
+                <h2 class="mb-2.5 text-lg font-bold">Криштиану Роналду</h2>
+                <p class="mb-2.5 italic text-slate-600">Португалия</p>
+                <p class="mb-2.5">Форвард сборной Португалии.</p>
+                <a href="PageRonaldo.html#ronaldo-page" class="text-sky-700 hover:text-sky-900">Подробнее »</a>
+            </div>
+            <img class="h-auto w-1/3 shrink-0 self-center lg:w-1/2" src="images/ronaldomain.jpg" alt="Криштиану Роналду">
+        </article>
+
+        <article class="flex flex-col-reverse items-stretch gap-3 border border-slate-400 bg-white p-2.5 text-left hover:bg-blue-100 lg:flex-row-reverse lg:items-start lg:gap-4">
+            <div class=" flex-1">
+                <h2 class="mb-2.5 text-lg font-bold">Ромелу Лукаку</h2>
+                <p class="mb-2.5 italic text-slate-600">Бельгия</p>
+                <p class="mb-2.5">Нападающий сборной Бельгии.</p>
+                <a href="PagewithTable.html#page-table" class="text-sky-700 hover:text-sky-900">Подробнее »</a>
+            </div>
+            <img class="h-auto w-1/3 shrink-0 self-center lg:w-1/2" src="images/lukaku.jpg" alt="Ромелу Лукаку">
+        </article>
+
+        <article class="flex flex-col-reverse items-stretch gap-3 p-2.5 text-left border border-sky-300 bg-sky-100 hover:bg-blue-100 lg:flex-row lg:items-start lg:gap-4 lg:text-right">
+            <div class=" flex-1">
+                <h2 class="mb-2.5 text-lg font-bold">Лионель Месси</h2>
+                <p class="mb-2.5 italic text-slate-600">Аргентина</p>
+                <p class="mb-2.5">Футболист сборной Аргентины.</p>
+                <a href="PagewithTable.html#page-table" class="text-sky-700 hover:text-sky-900">Подробнее »</a>
+            </div>
+            <img class="h-auto w-1/3 shrink-0 self-center lg:w-1/2" src="images/messi.jpg" alt="Лионель Месси">
+        </article>
+
+        <article class="flex flex-col-reverse items-stretch gap-3 border border-slate-400 bg-white p-2.5 text-left hover:bg-blue-100 lg:flex-row-reverse lg:items-start lg:gap-4">
+            <div class=" flex-1">
+                <h2 class="mb-2.5 text-lg font-bold">Джуд Беллингем</h2>
+                <p class="mb-2.5 italic text-slate-600">Англия</p>
+                <p class="mb-2.5">Полузащитник сборной Англии.</p>
+                <a href="PagewithTable.html#page-table" class="text-sky-700 hover:text-sky-900">Подробнее »</a>
+            </div>
+            <img class="h-auto w-1/3 shrink-0 self-center lg:w-1/2" src="images/belingham.jpg" alt="Джуд Беллингем">
+        </article>
+    </aside>
+
+    <div class="grid min-w-0 gap-5">
+        <article id="world-cup" class="flex flex-col-reverse items-stretch gap-3 border border-slate-400 bg-white p-2.5 md:flex-row-reverse lg:items-start lg:gap-4">
+            <div class="min-w-0 flex-1">
+                <h2 class="mb-4 text-left text-xl font-bold lg:text-center">Кубок чемпионата мира</h2>
+                <p class="mb-4">Кубок чемпионата мира FIFA — главный трофей мирового футбола, который получает сборная, победившая на чемпионате мира. Современный кубок используется с 1974 года и изготовлен из золота.</p>
+                <p class="mb-4">В истории турнира особое место занимают легендарные футболисты. Диего Марадона прославился благодаря выдающейся технике и дриблингу. Главным достижением его карьеры стала победа на чемпионате мира 1986 года.</p>
+                <p class="mb-4">Зинедин Зидан выступал за «Ювентус», «Реал Мадрид» и сборную Франции. Он стал чемпионом мира в 1998 году и чемпионом Европы в 2000 году. Бразилец Роналдо Назарио дважды становился чемпионом мира.</p>
+                <a href="#" class="inline-block border border-slate-800 bg-sky-700 px-2.5 py-1 text-white no-underline hover:bg-sky-900 lg:float-right">Подробнее »</a>
+            </div>
+            <img class="h-auto lg:h-full w-1/3 shrink-0 self-center lg:w-1/4" src="images/ChWorld.jpg" alt="Кубок чемпионата мира FIFA">
+        </article>
+
+        <article id="champions-league" class="flex flex-col-reverse items-stretch gap-3 border border-sky-300 bg-sky-100 p-2.5 md:flex-row-reverse lg:items-start lg:gap-4">
+            <div class="min-w-0 flex-1">
+                <h2 class="mb-4 text-left text-xl font-bold lg:text-center">Лига чемпионов</h2>
+                <p class="mb-4">Кубок Лиги чемпионов УЕФА — трофей, который вручается победителю главного европейского клубного турнира. За него соревнуются сильнейшие футбольные клубы Европы.</p>
+                <p class="mb-4">История европейского клубного футбола связана с известными игроками. Зинедин Зидан выступал за «Ювентус» и «Реал Мадрид». Роналдо Назарио играл за «Барселону», «Интер», «Реал Мадрид» и «Милан».</p>
+                <p class="mb-4">Наряду с командными трофеями в футболе существуют индивидуальные награды. Золотой мяч — ежегодная награда одному из лучших футболистов мира. Она была учреждена французским журналом France Football в 1956 году.</p>
+                <a href="#" class="inline-block border border-slate-800 bg-sky-700 px-2.5 py-1 text-white no-underline hover:bg-sky-900 lg:float-right">Подробнее »</a>
             </div>
 
-            <div class="article" id="champions-league">
-                <div>
-                    <h2>Лига чемпионов</h2>
-                    <p>Кубок Лиги чемпионов УЕФА — трофей, который вручается победителю главного европейского клубного турнира. За него соревнуются сильнейшие футбольные клубы Европы.</p>
-                    <p>История европейского клубного футбола связана с известными игроками. Зинедин Зидан выступал за «Ювентус» и «Реал Мадрид». Роналдо Назарио играл за «Барселону», «Интер», «Реал Мадрид» и «Милан».</p>
-                    <p>Наряду с командными трофеями в футболе существуют индивидуальные награды. Золотой мяч — ежегодная награда одному из лучших футболистов мира. Она была учреждена французским журналом France Football в 1956 году.</p>
-                    <a href="#">Подробнее »</a>
-                </div>
-                <img src="images/LC.jpg" alt="Кубок Лиги чемпионов УЕФА">
-            </div>
-        </div>
-    </main>
+            <img class="h-auto lg:h-full w-1/3 shrink-0 self-center lg:w-1/4" src="images/LC.jpg" alt="Кубок Лиги чемпионов УЕФА">
+        </article>
+    </div>
+</main>
 
-    <footer>
-        <p>2026 · Группа Б9124-09.03.04(3) · Ковгунов Д. В.</p>
-    </footer>
+<footer class="mx-auto my-4 w-[90%] border-t border-blue-200 py-4 text-center">
+    <p>2026 · Группа Б9124-09.03.04(3) · Ковгунов Д. В.</p>
+</footer>
 </body>
 </html>
